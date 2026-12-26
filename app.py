@@ -1,6 +1,6 @@
 from pathlib import Path
 import pandas as pd, streamlit as st, plotly.express as px
-D=Path(__file__).resolve().parent.parent/'data'
+D=Path(__file__).resolve().parent
 st.set_page_config('Zippto Night Owl',layout='wide')
 @st.cache_data
 def load():
